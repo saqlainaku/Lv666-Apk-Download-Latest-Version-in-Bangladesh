@@ -1,0 +1,9 @@
+H1: LMC 8.4 APK Download
+
+[Logo — centered]
+
+[Download button] https://www.mediafire.com/file/j3v3mhynwvonseg/LMC_8.4.apk/file
+
+LMC 8.4 is a Google Camera port for Android, built by Hasli on the Google Camera 8.4 base. It brings Pixel-style shooting tools, including HDR+, Night Sight, portrait mode, and astrophotography, to phones that do not include the official Pixel camera. The release most people install is R18 Fix 1, and it is free and does not need root on most phones that support the Camera2 API. How well it works depends on your phone model, your Android version, and which APK package you install.
+
+Hasli ships several APK packages that share the same camera features and use different package names, so extra lenses can show up on phones from Samsung, Xiaomi, Realme, Oppo, Vivo, and OnePlus. Start with the standard package; Snapcam, Scan3D, Aweme, Iris, and Google Lens builds are the alternatives when a wide or telephoto lens stays hidden. You can also import an XML config made for your handset to adjust sharpness, noise, and color. LMC 8.4 is an independent camera mod, separate from Google and from your phone manufacturer.
